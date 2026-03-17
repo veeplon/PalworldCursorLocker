@@ -1,0 +1,1 @@
+If you like play Palworld and watch a film or series together you can see that cusrsor sometimes cover the popup window. This project can fix it. It takes into opened menu, map, pause, is game expanded or not.
